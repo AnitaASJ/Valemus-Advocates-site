@@ -3638,6 +3638,29 @@ min-width: 0;
     color: #090536;
 }
 
+
+
+.whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 17px;
+    border: 1.5px solid goldenrod;
+     border-radius: 30px;
+    background: #25D366;
+    color: white;
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.25s ease;
+}
+
+.whatsapp-btn:hover {
+    transform: translateY(-2px);
+    background: #1da851;
+}
+
 /* Contact form */
 .contact-form-container {
     padding: 38px 32px;
